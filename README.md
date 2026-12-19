@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jaideep Gandhi Photography — Portfolio Website
+
+An image-led portfolio website for photographer **Jaideep Gandhi**, built for fast-loading galleries and smooth, cinematic motion that lets the work speak for itself.
+
+## Features
+
+- **Image-first design** — portfolio presentation optimised for photography
+- **Smooth motion** — Framer Motion transitions with GSAP animation
+- **Accessible components** — Radix UI primitives (accordion, slot)
+- **Responsive** — mobile-first layout with Tailwind CSS 4
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4
+- **Animation:** Framer Motion, GSAP
+- **UI:** Radix UI, Lucide React
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/sourabh2421/jaideepgandhiphotography.git
+cd jaideepgandhiphotography
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Author
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [Sourabh Singh](https://github.com/sourabh2421) — Full Stack Developer helping local businesses get found on Google.
