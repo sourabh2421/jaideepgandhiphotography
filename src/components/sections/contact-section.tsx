@@ -5,6 +5,7 @@ import { BlurFade } from "@/components/ui/blur-fade"
 import { Button } from "@/components/ui/button"
 import { ShimmerButton } from "@/components/ui/shimmer-button"
 import { trackMetaLead } from "@/components/analytics/meta-pixel"
+import { CONTACT_TEL_HREF, whatsappUrl } from "@/lib/site-config"
 import Image from "next/image"
 import {
   MessageCircle,
@@ -209,7 +210,7 @@ export function ContactSection() {
               <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
                 {/* WhatsApp Button */}
                 <a
-                  href="https://wa.me/919820000000?text=Hi%20Jaideep,%20I%20would%20like%20to%20inquire%20about%20wedding%20photography%20availability."
+                  href={whatsappUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full"
@@ -224,7 +225,7 @@ export function ContactSection() {
                 </a>
 
                 {/* Call Button */}
-                <a href="tel:+919820000000" className="w-full">
+                <a href={CONTACT_TEL_HREF} className="w-full">
                   <Button
                     variant="outline"
                     className="w-full justify-center gap-2 border-gold-400/50 hover:bg-gold-50 text-charcoal-800 font-semibold py-6 text-sm tracking-wide"
@@ -372,7 +373,7 @@ export function ContactSection() {
                         type="tel"
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+91 98200 00000"
+                        placeholder="+91 XXXXX XXXXX"
                         className={`w-full px-4 py-3 rounded-lg border bg-[#FCFBF9] text-charcoal-900 text-sm focus:outline-none focus:ring-2 transition-all placeholder:text-charcoal-400 ${
                           errors.phone
                             ? "border-red-400 focus:ring-red-300 focus:border-red-500"

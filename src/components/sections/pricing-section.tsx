@@ -1,4 +1,5 @@
 import { BlurFade } from "@/components/ui/blur-fade"
+import { CONTACT_SECTION_HREF } from "@/lib/site-config"
 import { ShimmerButton } from "@/components/ui/shimmer-button"
 import { Check, Sparkles, Clock, MapPin } from "lucide-react"
 
@@ -72,7 +73,7 @@ export function PricingSection() {
 
               {/* Lead-Gen CTA Button (Conversion Point 2) */}
               <div className="mt-8 w-full sm:w-auto">
-                <a href="#contact" className="w-full sm:w-auto inline-block">
+                <a href={CONTACT_SECTION_HREF} className="w-full sm:w-auto inline-block">
                   <ShimmerButton
                     shimmerColor="#FAF8F5"
                     className="w-full sm:w-auto px-10 py-4 shadow-xl border-gold-500/50 cursor-pointer"

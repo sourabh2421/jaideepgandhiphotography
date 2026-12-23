@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { CONTACT_SECTION_HREF } from "@/lib/site-config"
 import { BlurFade } from "@/components/ui/blur-fade"
 import { WordFadeIn } from "@/components/ui/word-fade-in"
 import { ShimmerButton } from "@/components/ui/shimmer-button"
@@ -62,7 +63,7 @@ export function HeroSection() {
 
         {/* Primary CTA Only */}
         <BlurFade delay={0.6} className="mt-10 w-full flex justify-center">
-          <a href="#contact" className="w-full sm:w-auto max-w-md sm:max-w-none">
+          <a href={CONTACT_SECTION_HREF} className="w-full sm:w-auto max-w-md sm:max-w-none">
             <ShimmerButton
               shimmerColor="#FFFFFF"
               background="#000000"

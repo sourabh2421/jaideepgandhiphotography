@@ -1,13 +1,10 @@
 "use client"
 
 import { trackMetaEvent } from "@/components/analytics/meta-pixel"
+import { whatsappUrl } from "@/lib/site-config"
 
 export function WhatsAppStickyButton() {
-  const phoneNumber = "919820000000"
-  const message = encodeURIComponent(
-    "Hi Jaideep, I would like to inquire about wedding photography availability."
-  )
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`
+  const whatsappHref = whatsappUrl()
 
   const handleClick = () => {
     trackMetaEvent("Contact", {
@@ -19,7 +16,7 @@ export function WhatsAppStickyButton() {
   return (
     <div className="fixed bottom-6 right-6 z-50">
       <a
-        href={whatsappUrl}
+        href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}
