@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
+import { CONTACT_SECTION_HREF } from "@/lib/site-config"
 import Image from "next/image"
 import { BlurFade } from "@/components/ui/blur-fade"
 import { Button } from "@/components/ui/button"
@@ -278,7 +279,7 @@ export function PortfolioSection() {
               asChild
               className="px-8 py-3 text-xs tracking-[0.18em] uppercase font-semibold shadow-md"
             >
-              <a href="#contact">Request Full Portfolio Access</a>
+              <a href={CONTACT_SECTION_HREF}>Request Full Portfolio Access</a>
             </Button>
           </div>
         </BlurFade>

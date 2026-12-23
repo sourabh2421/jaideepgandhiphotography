@@ -24,7 +24,6 @@ export async function POST(req: Request) {
       email,
       weddingDate,
       eventLocation,
-      message,
       serviceType,
       eventId,
     } = body
@@ -128,11 +127,6 @@ export async function POST(req: Request) {
         if (!fbResponse.ok) {
           console.error("[Meta CAPI Error Response]", metaApiResponse)
           metaApiError = metaApiResponse
-        } else {
-          console.log("[Meta CAPI Lead Event Success]", {
-            eventId: finalEventId,
-            events_received: metaApiResponse.events_received,
-          })
         }
       } catch (capiErr) {
         console.error("[Meta CAPI Request Exception]", capiErr)
@@ -144,18 +138,8 @@ export async function POST(req: Request) {
       )
     }
 
-    // Extensible Lead Forwarding Hook (e.g. Email / CRM / Webhook / WhatsApp notification)
-    console.log("[New Lead Received]", {
-      fullName,
-      phone,
-      email,
-      weddingDate,
-      eventLocation,
-      serviceType,
-      message,
-      eventId: finalEventId,
-      submittedAt: new Date().toISOString(),
-    })
+    // TODO: forward the lead to email/CRM/WhatsApp here. It is currently
+    // only sent to Meta CAPI above and is not persisted anywhere.
 
     return NextResponse.json({
       success: true,

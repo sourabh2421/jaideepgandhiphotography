@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { CONTACT_SECTION_HREF } from "@/lib/site-config"
 import { BlurFade } from "@/components/ui/blur-fade"
 import { ArrowUpRight, Sparkles } from "lucide-react"
 
@@ -94,7 +95,7 @@ export function ServicesSection() {
 
                   <div className="mt-5 sm:mt-6 pt-5 sm:pt-6 border-t border-gold-100 flex items-center justify-between">
                     <a
-                      href="#contact"
+                      href={CONTACT_SECTION_HREF}
                       className="inline-flex items-center gap-1.5 text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] font-semibold text-gold-700 group-hover:text-charcoal-900 transition-colors"
                     >
                       Inquire For Custom Package
